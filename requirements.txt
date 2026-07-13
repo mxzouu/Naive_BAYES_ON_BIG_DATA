@@ -1,0 +1,8 @@
+pyspark==3.5.1
+pandas
+numpy
+matplotlib
+scikit-learn
+jupyter
+notebook
+ipykernel

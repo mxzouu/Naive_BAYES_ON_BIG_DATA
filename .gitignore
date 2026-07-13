@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.venv-linux/
+.ipynb_checkpoints/
+.claude/
+
+# report is submitted separately by email, not part of this repo
+report/
+
+# third-party reference PDFs, not project deliverables
+indicationsIASDapp2026.pdf
+naive_bayes_thesis.pdf

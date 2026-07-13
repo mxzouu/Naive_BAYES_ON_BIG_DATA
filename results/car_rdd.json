@@ -1,0 +1,33 @@
+{
+  "accuracy": 0.8642714570858283,
+  "error_rate": 0.1357285429141717,
+  "confusion": {
+    "unacc|unacc": 342,
+    "unacc|acc": 20,
+    "acc|unacc": 22,
+    "acc|acc": 81,
+    "good|acc": 13,
+    "vgood|vgood": 7,
+    "good|unacc": 1,
+    "good|good": 3,
+    "acc|good": 2,
+    "vgood|acc": 9,
+    "good|vgood": 1
+  },
+  "classes": [
+    "acc",
+    "good",
+    "unacc",
+    "vgood"
+  ],
+  "cv_fold_accuracies": [
+    0.8584070796460177,
+    0.8867924528301887,
+    0.827027027027027,
+    0.8208955223880597,
+    0.8010204081632653,
+    0.8357487922705314
+  ],
+  "best_fold": 1,
+  "wall_time_seconds": 18.6658878326416
+}

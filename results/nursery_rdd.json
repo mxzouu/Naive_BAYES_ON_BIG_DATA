@@ -1,0 +1,30 @@
+{
+  "accuracy": 0.9022187822497421,
+  "error_rate": 0.09778121775025794,
+  "confusion": {
+    "not_recom|not_recom": 1275,
+    "priority|priority": 1161,
+    "very_recom|very_recom": 5,
+    "priority|spec_prior": 138,
+    "spec_prior|spec_prior": 1056,
+    "spec_prior|priority": 146,
+    "very_recom|priority": 95
+  },
+  "classes": [
+    "not_recom",
+    "priority",
+    "recommend",
+    "spec_prior",
+    "very_recom"
+  ],
+  "cv_fold_accuracies": [
+    0.8986754966887417,
+    0.8906352324819908,
+    0.9012760241773002,
+    0.911408540471638,
+    0.9133910726182545,
+    0.9018817204301075
+  ],
+  "best_fold": 4,
+  "wall_time_seconds": 18.709221363067627
+}
