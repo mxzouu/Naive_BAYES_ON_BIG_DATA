@@ -3,7 +3,6 @@ __pycache__/
 .venv/
 .venv-linux/
 .ipynb_checkpoints/
-.claude/
 
 # report is submitted separately by email, not part of this repo
 report/
